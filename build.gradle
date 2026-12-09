@@ -19,13 +19,7 @@ repositories {
 
 dependencies {
     compileOnly("org.spigotmc:spigot-api:1.21.1-R0.1-SNAPSHOT")
-    // https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind
-    compileOnly("com.fasterxml.jackson.core:jackson-databind:2.18.1")
     compileOnly("com.google.code.gson:gson:2.11.0")
-    // https://mvnrepository.com/artifact/org.quartz-scheduler/quartz
-    compileOnly("org.quartz-scheduler:quartz:2.5.0-rc2")
-
-
 }
 
 def targetJavaVersion = 21
